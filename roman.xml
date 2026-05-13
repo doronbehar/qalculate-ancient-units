@@ -1,0 +1,485 @@
+<?xml version="1.0"?>
+<!-- Ancient Roman units of measurement -->
+<!-- https://en.wikipedia.org/wiki/Ancient_Roman_units_of_measurement -->
+<!-- Base: pes (Roman foot) = 296 mm = 0.296 m; libra = 328.9 g; sextarius = 546 mL -->
+<QALCULATE version="5.9.0">
+
+  <!-- ===== LENGTH ===== -->
+  <!-- Anchor: pes = 0.296 m -->
+  <category>
+    <title>Length (Roman)</title>
+
+    <unit type="alias">
+      <title>Pes (Roman Foot)</title>
+      <names>r:pes,p:pedes,a:pes_rom</names>
+      <base>
+        <unit>m</unit>
+        <relation>0.296</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Digitus (Roman Finger)</title>
+      <names>r:digitus,p:digiti,a:dig_rom</names>
+      <base>
+        <unit>pes</unit>
+        <!-- 1/16 pes -->
+        <relation>1/16</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Uncia (Roman Inch)</title>
+      <names>r:uncia_length,p:unciae_length,a:unc_len</names>
+      <base>
+        <unit>pes</unit>
+        <!-- 1/12 pes -->
+        <relation>1/12</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Palmus (Roman Palm)</title>
+      <names>r:palmus,p:palmi,a:palm_rom</names>
+      <base>
+        <unit>pes</unit>
+        <!-- 1/4 pes -->
+        <relation>1/4</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Cubitum (Roman Cubit)</title>
+      <names>r:cubitum,p:cubita,a:cubit_rom</names>
+      <base>
+        <unit>pes</unit>
+        <!-- 3/2 pedes -->
+        <relation>3/2</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Gradus (Roman Step)</title>
+      <names>r:gradus,p:gradus_pl,a:grad_rom</names>
+      <base>
+        <unit>pes</unit>
+        <!-- 5/2 pedes -->
+        <relation>5/2</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Passus (Roman Pace)</title>
+      <names>r:passus,p:passus_pl,a:pass_rom</names>
+      <base>
+        <unit>pes</unit>
+        <!-- 5 pedes -->
+        <relation>5</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Decempeda (Roman Perch)</title>
+      <names>r:decempeda,p:decempedae,a:decem</names>
+      <base>
+        <unit>pes</unit>
+        <!-- 10 pedes -->
+        <relation>10</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Actus (Roman Track)</title>
+      <names>r:actus,p:actus_pl,a:act_rom</names>
+      <base>
+        <unit>pes</unit>
+        <!-- 120 pedes -->
+        <relation>120</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Stadium (Roman Stade)</title>
+      <names>r:stadium_rom,p:stadia_rom,a:stad_rom</names>
+      <base>
+        <unit>pes</unit>
+        <!-- 625 pedes -->
+        <relation>625</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Mille Passus (Roman Mile)</title>
+      <names>r:mille_passus,a:mp_rom,a:millepassus</names>
+      <base>
+        <unit>pes</unit>
+        <!-- 5000 pedes -->
+        <relation>5000</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Leuga (Gallic League)</title>
+      <names>r:leuga,p:leugae,a:leuga_rom</names>
+      <base>
+        <unit>pes</unit>
+        <!-- 7500 pedes -->
+        <relation>7500</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+  </category>
+
+  <!-- ===== AREA ===== -->
+  <!-- Jugerum = 28800 pes² = 28800 × (0.296 m)² = 28800 × 0.087616 m² = 2523.34 m² -->
+  <category>
+    <title>Area (Roman)</title>
+
+    <unit type="alias">
+      <title>Scrupulum (Roman Square Perch)</title>
+      <names>r:scrupulum_area,a:scrup_area</names>
+      <base>
+        <unit>m^2</unit>
+        <!-- 100 pes² = 100 × 0.087616 = 8.7616 m² -->
+        <relation>8.7616</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Actus Quadratus (Roman Square Actus)</title>
+      <names>r:actus_quadratus,a:acnua</names>
+      <base>
+        <unit>m^2</unit>
+        <!-- 14400 pes² = 14400 × 0.087616 = 1261.67 m² -->
+        <relation>1261.67</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Jugerum (Roman Acre)</title>
+      <names>r:jugerum,p:jugera,a:jug_rom</names>
+      <base>
+        <unit>m^2</unit>
+        <!-- 28800 pes² = 2523.34 m² -->
+        <relation>2523.34</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Heredium</title>
+      <names>r:heredium,p:heredia,a:hered</names>
+      <base>
+        <unit>jugerum</unit>
+        <!-- 2 jugera -->
+        <relation>2</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Centuria (Roman Hundred)</title>
+      <names>r:centuria_area,p:centuriae_area,a:cent_area</names>
+      <base>
+        <unit>jugerum</unit>
+        <!-- 200 jugera -->
+        <relation>200</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Saltus</title>
+      <names>r:saltus,p:saltus_pl,a:salt_rom</names>
+      <base>
+        <unit>jugerum</unit>
+        <!-- 800 jugera -->
+        <relation>800</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+  </category>
+
+  <!-- ===== VOLUME (LIQUID & DRY) ===== -->
+  <!-- Congius = 3.27 L; sextarius = 1/6 congius = 0.546 L -->
+  <category>
+    <title>Volume (Roman)</title>
+
+    <unit type="alias">
+      <title>Congius (Roman Gallon)</title>
+      <names>r:congius,p:congii,a:cong_rom</names>
+      <base>
+        <unit>L</unit>
+        <relation>3.27</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Ligula (Roman Spoonful)</title>
+      <names>r:ligula,p:ligulae,a:ligu_rom</names>
+      <base>
+        <unit>congius</unit>
+        <!-- 1/288 congius -->
+        <relation>1/288</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Cyathus (Roman Ladle)</title>
+      <names>r:cyathus,p:cyathi,a:cyath_rom</names>
+      <base>
+        <unit>congius</unit>
+        <!-- 1/72 congius -->
+        <relation>1/72</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Acetabulum (Roman Cup)</title>
+      <names>r:acetabulum,p:acetabula,a:acet_rom</names>
+      <base>
+        <unit>congius</unit>
+        <!-- 1/48 congius -->
+        <relation>1/48</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Quartarius (Roman Quarter-Pint)</title>
+      <names>r:quartarius,p:quartarii,a:quart_rom</names>
+      <base>
+        <unit>congius</unit>
+        <!-- 1/24 congius -->
+        <relation>1/24</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Hemina (Roman Half-Pint)</title>
+      <names>r:hemina,p:heminae,a:hemi_rom</names>
+      <base>
+        <unit>congius</unit>
+        <!-- 1/12 congius -->
+        <relation>1/12</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Sextarius (Roman Pint)</title>
+      <names>r:sextarius,p:sextarii,a:sext_rom</names>
+      <base>
+        <unit>congius</unit>
+        <!-- 1/6 congius -->
+        <relation>1/6</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Urna (Roman Urn)</title>
+      <names>r:urna,p:urnae,a:urna_rom</names>
+      <base>
+        <unit>congius</unit>
+        <!-- 4 congii -->
+        <relation>4</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Amphora Quadrantal (Roman Jar)</title>
+      <names>r:amphora,p:amphorae,a:amph_rom</names>
+      <base>
+        <unit>congius</unit>
+        <!-- 8 congii -->
+        <relation>8</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Culeus (Roman Cask)</title>
+      <names>r:culeus,p:culei,a:cule_rom</names>
+      <base>
+        <unit>congius</unit>
+        <!-- 160 congii -->
+        <relation>160</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <!-- Dry-only units -->
+    <unit type="alias">
+      <title>Modius (Roman Peck)</title>
+      <names>r:modius_rom,p:modii_rom,a:mod_rom</names>
+      <base>
+        <unit>congius</unit>
+        <!-- 8/3 congii -->
+        <relation>8/3</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Modius Castrensis (Military Peck)</title>
+      <names>r:modius_castrensis,a:modc_rom</names>
+      <base>
+        <unit>congius</unit>
+        <!-- 4 congii -->
+        <relation>4</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+  </category>
+
+  <!-- ===== MASS ===== -->
+  <!-- Libra = 328.9 g; uncia = 1/12 libra = 27.408 g -->
+  <category>
+    <title>Mass (Roman)</title>
+
+    <unit type="alias">
+      <title>Libra (Roman Pound)</title>
+      <names>r:libra_rom,p:librae_rom,a:lib_rom</names>
+      <base>
+        <unit>g</unit>
+        <relation>328.9</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Uncia (Roman Ounce)</title>
+      <names>r:uncia_rom,p:unciae_rom,a:unc_rom</names>
+      <base>
+        <unit>libra_rom</unit>
+        <!-- 1/12 libra -->
+        <relation>1/12</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Semuncia (Roman Half-Ounce)</title>
+      <names>r:semuncia,p:semunciae,a:semunc</names>
+      <base>
+        <unit>uncia_rom</unit>
+        <!-- 1/2 uncia -->
+        <relation>1/2</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Sextula</title>
+      <names>r:sextula,p:sextulae,a:sextul</names>
+      <base>
+        <unit>uncia_rom</unit>
+        <!-- 1/6 uncia -->
+        <relation>1/6</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Scrupulum (Roman Scruple)</title>
+      <names>r:scrupulum_rom,p:scrupula_rom,a:scrup_rom</names>
+      <base>
+        <unit>uncia_rom</unit>
+        <!-- 1/24 uncia -->
+        <relation>1/24</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Obolus (Roman Obol)</title>
+      <names>r:obolus_rom,p:oboli_rom,a:obol_rom</names>
+      <base>
+        <unit>uncia_rom</unit>
+        <!-- 1/48 uncia -->
+        <relation>1/48</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Siliqua (Roman Carat)</title>
+      <names>r:siliqua,p:siliquae,a:siliq</names>
+      <base>
+        <unit>uncia_rom</unit>
+        <!-- 1/144 uncia -->
+        <relation>1/144</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <!-- Libra fractions (common named weights) -->
+    <unit type="alias">
+      <title>Semis (Roman Half-Pound)</title>
+      <names>r:semis_rom,a:semi_rom</names>
+      <base>
+        <unit>libra_rom</unit>
+        <!-- 1/2 libra -->
+        <relation>1/2</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Triens (Roman Third-Pound)</title>
+      <names>r:triens_rom,a:trien_rom</names>
+      <base>
+        <unit>libra_rom</unit>
+        <!-- 1/3 libra -->
+        <relation>1/3</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Quadrans (Roman Quarter-Pound)</title>
+      <names>r:quadrans_rom,a:quad_rom</names>
+      <base>
+        <unit>libra_rom</unit>
+        <!-- 1/4 libra -->
+        <relation>1/4</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Sextans (Roman Sixth-Pound)</title>
+      <names>r:sextans_rom,a:sext_wt</names>
+      <base>
+        <unit>libra_rom</unit>
+        <!-- 1/6 libra -->
+        <relation>1/6</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+  </category>
+
+</QALCULATE>

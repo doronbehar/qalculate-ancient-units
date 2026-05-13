@@ -1,0 +1,406 @@
+<?xml version="1.0"?>
+<!-- Byzantine units of measurement -->
+<!-- https://en.wikipedia.org/wiki/Byzantine_units_of_measurement -->
+<!-- Base: pous (Byzantine foot) = 0.3123 m; litra = 327.6 g; xesta = 0.548 L -->
+<!-- Weight base: litra = 327.6 g (c. AD 309, Constantine); 12 ounces to the litra -->
+<QALCULATE version="5.10.0">
+  <!-- ===== LENGTH ===== -->
+  <!-- Anchor: pous = 0.3123 m -->
+  <category>
+    <title>Length (Byzantine)</title>
+
+    <unit type="alias">
+      <title>Pous (Byzantine Foot)</title>
+      <names>r:pous,p:podes,a:pous_byz</names>
+      <base>
+        <unit>m</unit>
+        <relation>0.3123</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Daktylos (Byzantine Finger/Digit)</title>
+      <names>r:daktylos,p:daktyloi,a:dakt_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 1/16 pous -->
+        <relation>1/16</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Palaiste (Byzantine Palm)</title>
+      <names>r:palaiste,p:palaistai,a:pala_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 1/4 pous -->
+        <relation>1/4</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Hemipodion (Byzantine Half-Foot)</title>
+      <names>r:hemipodion,p:hemipodia,a:hemi_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 1/2 pous -->
+        <relation>1/2</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Spithame (Byzantine Span)</title>
+      <names>r:spithame,p:spithamai,a:spith_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 3/4 pous -->
+        <relation>3/4</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Demosios Pechys (Byzantine Public Cubit)</title>
+      <names>r:demosios_pechys,a:pub_cubit_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 3/2 podes (24 daktyloi) -->
+        <relation>3/2</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Basilikos Pechys (Byzantine Imperial Cubit)</title>
+      <names>r:basilikos_pechys,a:imp_cubit_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 2 podes -->
+        <relation>2</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Bema Haploun (Byzantine Single Pace)</title>
+      <names>r:bema_haploun,a:pace1_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 5/2 podes -->
+        <relation>5/2</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Bema Diploun (Byzantine Double Pace)</title>
+      <names>r:bema_diploun,a:pace2_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 5 podes -->
+        <relation>5</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Haple Orguia (Byzantine Simple Fathom)</title>
+      <names>r:haple_orguia,a:fathom_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 6 podes -->
+        <relation>6</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Basilike Orguia (Byzantine Imperial Fathom)</title>
+      <names>r:basilike_orguia,a:imp_fathom_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 27/4 podes (6.75) -->
+        <relation>27/4</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Dekapodon (Byzantine Perch)</title>
+      <names>r:dekapodon,p:dekapoda,a:deka_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 10 podes -->
+        <relation>10</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Schoinion (Byzantine Land Chain)</title>
+      <!-- Used as the basis of land tax assessment; standard value 60 podes -->
+      <names>r:schoinion,p:schoinia,a:schoin_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 60 podes (standard; 72-podes variant also attested) -->
+        <relation>60</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Plethron (Byzantine Furlong)</title>
+      <names>r:plethron_byz,p:plethron_byz_pl,a:pleth_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 100 podes -->
+        <relation>100</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Stadion (Byzantine Stade)</title>
+      <names>r:stadion_byz,p:stadia_byz,a:stad_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 600 podes -->
+        <relation>600</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Doxariou Bole (Byzantine Bowshot)</title>
+      <names>r:doxariou_bole,a:bowshot_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 1000 podes -->
+        <relation>1000</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Milion (Byzantine Mile)</title>
+      <names>r:milion,p:milia_byz,a:mil_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 5000 podes (= Roman mile) -->
+        <relation>5000</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Skhoinos (Byzantine Schoenus)</title>
+      <names>r:skhoinos,p:skhoinoi,a:skhoin_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 20000 podes -->
+        <relation>20000</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Hodos Hemeras (Byzantine Day's Journey)</title>
+      <names>r:hodos_hemeras,a:dayjourney_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 150000 podes -->
+        <relation>150000</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Hodos Sabbatou (Byzantine Week's Journey)</title>
+      <names>r:hodos_sabbatou,a:weekjourney_byz</names>
+      <base>
+        <unit>pous</unit>
+        <!-- 1050000 podes -->
+        <relation>1050000</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+  </category>
+
+  <!-- ===== AREA ===== -->
+  <!-- Stremma = 10000 pous² = 10000 × (0.3123)² = 10000 × 0.097531 = 975.31 m² -->
+  <category>
+    <title>Area (Byzantine)</title>
+
+    <unit type="alias">
+      <title>Stremma (Byzantine Land Area)</title>
+      <names>r:stremma,p:stremmata,a:stremma_byz</names>
+      <base>
+        <unit>m^2</unit>
+        <!-- 10000 pous² ≈ 975.31 m² -->
+        <relation>975.31</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Modios (Byzantine Land Modios)</title>
+      <!-- ≈ 30000 pous² = 3 stremma = 2925.93 m² -->
+      <names>r:modios_area,p:modioi_area,a:mod_area_byz</names>
+      <base>
+        <unit>stremma</unit>
+        <!-- 3 stremmata -->
+        <relation>3</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+  </category>
+
+  <!-- ===== VOLUME ===== -->
+  <!-- Xesta (= Roman sextarius) = 0.548 L; Litra (liquid) = 4 xestai = 2.192 L -->
+  <category>
+    <title>Volume (Byzantine)</title>
+
+    <unit type="alias">
+      <title>Xestes (Byzantine Pint)</title>
+      <!-- = Roman sextarius = 0.548 L -->
+      <names>r:xestes,p:xestai,a:xest_byz</names>
+      <base>
+        <unit>L</unit>
+        <relation>0.548</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Ouggia (Byzantine Liquid Ounce)</title>
+      <!-- = Roman uncia = 1/8 litra (liquid) = 1/2 kotyle -->
+      <names>r:ouggia_vol,p:ouggiai_vol,a:oug_vol_byz</names>
+      <base>
+        <unit>xestes</unit>
+        <!-- 1/4 xestes (hemixestion = 1/2 xestes; ouggia = 1/2 of that) -->
+        <relation>1/4</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Kotyle (Byzantine Half-Pint)</title>
+      <!-- = Roman hemina = 1/2 xestes -->
+      <names>r:kotyle,p:kotylai,a:koty_byz</names>
+      <base>
+        <unit>xestes</unit>
+        <!-- 1/2 xestes -->
+        <relation>1/2</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Litra (Byzantine Liquid Pound)</title>
+      <!-- = Roman libra (liquid) ≈ 2.192 L (= 4 xestai per Wikipedia table: 1 litra) -->
+      <names>r:litra_vol,p:litrai_vol,a:litr_vol_byz</names>
+      <base>
+        <unit>xestes</unit>
+        <!-- 4 xestai -->
+        <relation>4</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Phoucta (Byzantine Handful)</title>
+      <!-- ≈ 1 + 13/24 litrai = 37/24 litrai of liquid -->
+      <names>r:phoucta,p:phouktai,a:phoukt_byz</names>
+      <base>
+        <unit>litra_vol</unit>
+        <!-- 37/24 litrai_vol -->
+        <relation>37/24</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Modios (Byzantine Liquid Modios)</title>
+      <!-- = 40 litrai (liquid) -->
+      <names>r:modios_vol,p:modioi_vol,a:mod_vol_byz</names>
+      <base>
+        <unit>litra_vol</unit>
+        <!-- 40 litrai -->
+        <relation>40</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+  </category>
+
+  <!-- ===== MASS ===== -->
+  <!-- Litra (weight) = 327.6 g; 12 ounces (ouggiai) to the litra -->
+  <category>
+    <title>Mass (Byzantine)</title>
+
+    <unit type="alias">
+      <title>Litra (Byzantine Pound)</title>
+      <names>r:litra_byz,p:litrai_byz,a:litr_byz</names>
+      <base>
+        <unit>g</unit>
+        <relation>327.6</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Ouggia (Byzantine Ounce)</title>
+      <!-- = Roman uncia = 1/12 litra -->
+      <names>r:ouggia_byz,p:ouggiai_byz,a:oug_byz</names>
+      <base>
+        <unit>litra_byz</unit>
+        <!-- 1/12 litra -->
+        <relation>1/12</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Nomisma (Byzantine Solidus)</title>
+      <!-- = 1/72 litra; Constantine established 72 solidi to the pound -->
+      <names>r:nomisma,p:nomismata,a:nom_byz</names>
+      <base>
+        <unit>litra_byz</unit>
+        <!-- 1/72 litra -->
+        <relation>1/72</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Semisis (Byzantine Half-Solidus)</title>
+      <names>r:semisis_byz,p:semiseis_byz,a:semi_byz</names>
+      <base>
+        <unit>nomisma</unit>
+        <!-- 1/2 nomisma -->
+        <relation>1/2</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Gramma (Byzantine Scruple)</title>
+      <!-- = tremisis = 1/3 nomisma = 1/216 litra -->
+      <names>r:gramma_byz,p:grammata_byz,a:gram_byz</names>
+      <base>
+        <unit>nomisma</unit>
+        <!-- 1/3 nomisma -->
+        <relation>1/3</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+  </category>
+
+</QALCULATE>

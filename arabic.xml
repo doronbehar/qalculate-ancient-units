@@ -1,0 +1,318 @@
+<?xml version="1.0"?>
+<!-- Ancient Arabic units of measurement -->
+<!-- https://en.wikipedia.org/wiki/Ancient_Arabic_units_of_measurement -->
+<!-- Supplementary sources: -->
+<!--   https://en.wikipedia.org/wiki/Mithqal -->
+<!--   https://en.wikipedia.org/wiki/Dirham -->
+<!--   https://en.wikipedia.org/wiki/Ratl -->
+<!--   https://en.wikipedia.org/wiki/Sa_(Islamic_measure) -->
+<!--   https://en.wikipedia.org/wiki/Uqiyyah -->
+<!--   https://en.wikipedia.org/wiki/Jerib -->
+<!--
+  Key anchors:
+    qadam (Arabic foot) = 0.32 m  (~32 cm, Wikipedia)
+    mithqal             = 4.25 g  (Islamic gold standard, Wikipedia)
+    dirham              = 7/10 mithqal = 2.975 g
+    ratl (Baghdad)      = 130 dirham  = 386.75 g
+    sa'                 = 4.2125 L    ("Sa' of the Prophet", Hinz/Wikipedia)
+    mudd                = 1/4 sa'     = 1.053125 L
+    jerib               = 2000 m²     (Arabic/Afghan standard, Wikipedia)
+-->
+<QALCULATE version="5.9.0">
+
+  <!-- ===== LENGTH ===== -->
+  <!-- Anchor: qadam (Arabic foot) = 0.32 m -->
+  <category>
+    <title>Length (Arabic)</title>
+
+    <unit type="alias">
+      <title>Qadam (Arabic Foot)</title>
+      <names>r:qadam,p:aqdام,a:qad_ar</names>
+      <base>
+        <unit>m</unit>
+        <relation>0.32</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Isabah (Arabic Finger)</title>
+      <!-- 1/16 qadam ≈ 2.25 cm (Wikipedia: ~2.25 cm) -->
+      <names>r:isabah,p:asabi,a:isab_ar</names>
+      <base>
+        <unit>qadam</unit>
+        <relation>1/16</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Qabdhah (Arabic Palm)</title>
+      <!-- 1/4 qadam ≈ 9 cm (Wikipedia: ~9 cm) -->
+      <names>r:qabdhah,p:qabadhat,a:qabd_ar</names>
+      <base>
+        <unit>qadam</unit>
+        <relation>1/4</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Dhira (Arabic Cubit)</title>
+      <!-- Traditional: 2 qadams; later standardized to 1.5 qadams.
+           Wikipedia gives both; we use the older 2-qadams value as the base. -->
+      <names>r:dhira,p:adhira,a:dhir_ar</names>
+      <base>
+        <unit>qadam</unit>
+        <relation>2</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Qamah (Arabic Fathom)</title>
+      <!-- 6 qadams ≈ 1.92 m (Wikipedia: ~1.92 m) -->
+      <names>r:qamah,p:qamat,a:qama_ar</names>
+      <base>
+        <unit>qadam</unit>
+        <relation>6</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Qasbah (Arabic Cane/Perch)</title>
+      <!-- 12 qadams ≈ 3.84 m (Wikipedia: ~3.84 m) -->
+      <names>r:qasbah,p:qasabat,a:qasb_ar</names>
+      <base>
+        <unit>qadam</unit>
+        <relation>12</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Seir (Arabic Stade)</title>
+      <!-- 600 qadams ≈ 192 m (Wikipedia: stade, ~192 m) -->
+      <names>r:seir_ar,a:seir</names>
+      <base>
+        <unit>qadam</unit>
+        <relation>600</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Ghalwah</title>
+      <!-- 720 qadams ≈ 230.4 m (Wikipedia) -->
+      <names>r:ghalwah,p:ghalawat,a:ghal_ar</names>
+      <base>
+        <unit>qadam</unit>
+        <relation>720</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Parasang (Arabic League)</title>
+      <!-- 18000 qadams ≈ 5.76 km (Wikipedia: ~5.76 km) -->
+      <names>r:parasang,p:parasangs,a:farsakh</names>
+      <base>
+        <unit>qadam</unit>
+        <relation>18000</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Barid</title>
+      <!-- 4 parasang ≈ 23.04 km (Wikipedia) -->
+      <names>r:barid,p:burud,a:barid_ar</names>
+      <base>
+        <unit>parasang</unit>
+        <relation>4</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Marhalah (Arabic Day's Journey)</title>
+      <!-- 8 parasang ≈ 46.08 km (Wikipedia: "a village-length") -->
+      <names>r:marhalah,p:marahil,a:marh_ar</names>
+      <base>
+        <unit>parasang</unit>
+        <relation>8</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+  </category>
+
+  <!-- ===== AREA ===== -->
+  <!-- Jerib = 2000 m² (Wikipedia, Afghan/Arabic standard) -->
+  <!-- Qasbah² = 12² qadams² = 144 × 0.1024 m² = 14.7456 m² -->
+  <category>
+    <title>Area (Arabic)</title>
+
+    <unit type="alias">
+      <title>Qasbah Murabbah (Square Cane)</title>
+      <!-- 1 qasbah² = 144 qadams² = 144 × (0.32)² = 14.7456 m² -->
+      <names>r:qasbah_sq,a:qasb_sq</names>
+      <base>
+        <unit>m^2</unit>
+        <relation>14.7456</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Jerib (Arabic Acre)</title>
+      <!-- 2000 m² — Arabic/Afghan standard (Wikipedia) -->
+      <names>r:jerib,p:ajribah,a:jerib_ar,a:djerib</names>
+      <base>
+        <unit>m^2</unit>
+        <relation>2000</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+  </category>
+
+  <!-- ===== VOLUME ===== -->
+  <!--
+    Anchor: sa' = 4.2125 L ("Sa' of the Prophet", Walther Hinz via Wikipedia)
+    mudd   = 1/4 sa' = 1.053125 L
+    ratl   = 4/3 mudd (Medina: 1 mudd = 3/4 ratl, i.e. 1 sa' = 5⅓ ratl → 1 ratl = sa'/5.333…)
+    wasq   = 60 sa'
+    makkuk = 3 sa'  (al-Maqdisi: 1 sa' = 1/3 makkuk)
+  -->
+  <category>
+    <title>Volume (Arabic)</title>
+
+    <unit type="alias">
+      <title>Sa' (Arabic Bushel)</title>
+      <!-- "Sa' of the Prophet" = 4.2125 L (Walther Hinz, via Wikipedia) -->
+      <names>r:sa_ar,p:aswa,a:sa</names>
+      <base>
+        <unit>L</unit>
+        <relation>4.2125</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Mudd (Arabic Pint)</title>
+      <!-- 1/4 sa' (universal agreement per Wikipedia) -->
+      <names>r:mudd,p:amdad,a:mudd_ar</names>
+      <base>
+        <unit>sa_ar</unit>
+        <relation>1/4</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Makkuk</title>
+      <!-- 3 sa' (al-Maqdisi: 1 sa' = 1/3 makkuk, Wikipedia) -->
+      <names>r:makkuk,p:mawawik,a:makk_ar</names>
+      <base>
+        <unit>sa_ar</unit>
+        <relation>3</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Wasq</title>
+      <!-- 60 sa' (Wikipedia: 1 wasq = 60 sa') -->
+      <names>r:wasq,p:awsaq,a:wasq_ar</names>
+      <base>
+        <unit>sa_ar</unit>
+        <relation>60</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+  </category>
+
+  <!-- ===== MASS ===== -->
+  <!--
+    Anchor: mithqal = 4.25 g (Wikipedia, Islamic gold standard)
+    dirham  = 7/10 mithqal = 2.975 g  (all schools agree: 10 dirham = 7 mithqal)
+    daniq   = 1/8 dirham              (Islamic dirham = 8 daniqs)
+    nashsh  = 20 dirham
+    uqiyyah = 40 dirham = 119 g
+    ratl    = 130 dirham = 386.75 g   (Baghdadi standard, Wikipedia/Ratl article)
+  -->
+  <category>
+    <title>Mass (Arabic)</title>
+
+    <unit type="alias">
+      <title>Mithqal (Arabic Gold Weight)</title>
+      <!-- = 4.25 g (Wikipedia) -->
+      <names>r:mithqal,p:mathaqil,a:mith_ar</names>
+      <base>
+        <unit>g</unit>
+        <relation>4.25</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Dirham (Arabic Silver Weight)</title>
+      <!-- 7/10 mithqal = 2.975 g (Wikipedia) -->
+      <names>r:dirham_wt,p:darahim_wt,a:dirh_ar</names>
+      <base>
+        <unit>mithqal</unit>
+        <relation>7/10</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Daniq (Arabic Sixth-Dirham)</title>
+      <!-- 1/8 dirham (Islamic dirham = 8 daniqs, Wikipedia/Dirham article) -->
+      <names>r:daniq,p:dawaniq,a:daniq_ar</names>
+      <base>
+        <unit>dirham_wt</unit>
+        <relation>1/8</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Nashsh</title>
+      <!-- 20 dirham (Wikipedia/Ratl article) -->
+      <names>r:nashsh,a:nash_ar</names>
+      <base>
+        <unit>dirham_wt</unit>
+        <relation>20</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Uqiyyah (Arabic Ounce)</title>
+      <!-- 40 dirham (Wikipedia: uqiyyah = 40 dirham) -->
+      <names>r:uqiyyah,p:awqiyyah,a:uqiy_ar</names>
+      <base>
+        <unit>dirham_wt</unit>
+        <relation>40</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+    <unit type="alias">
+      <title>Ratl (Arabic Pound)</title>
+      <!-- Baghdadi standard: 130 dirham = 386.75 g (Wikipedia/Ratl) -->
+      <names>r:ratl,p:artal,a:ratl_ar</names>
+      <base>
+        <unit>dirham_wt</unit>
+        <relation>130</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+
+  </category>
+
+</QALCULATE>

@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<!-- https://github.com/Qalculate/libqalculate/issues/889 -->
+<!-- https://en.wikipedia.org/wiki/FFF_system -->
+<QALCULATE version="5.9.0">
+  <category>
+    <title>Mass</title>
+    <unit type="alias">
+      <title>Firkin</title>
+      <names>r:firkin,a:fir</names>
+      <base>
+        <unit>lb</unit>
+        <relation>90</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+  </category>
+  <category>
+    <title>Time</title>
+    <unit type="alias">
+      <title>Fortnight</title>
+      <names>r:fortnight,p:fortnights,a:ftn</names>
+      <base>
+        <unit>week</unit>
+        <relation>2</relation>
+        <exponent>1</exponent>
+      </base>
+    </unit>
+  </category>
+</QALCULATE>
